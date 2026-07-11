@@ -1,0 +1,15 @@
+node_modules/
+temporary screenshots/
+.claude/
+
+# unrelated design-skill package files present in this folder, not part of the site
+SKILL.md
+SKILL аа.md
+core.py
+core.cpython-314.pyc
+design_system.py
+design_system.cpython-314.pyc
+search.py
+search.cpython-314.pyc
+plugin.json
+data/

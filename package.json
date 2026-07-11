@@ -1,0 +1,15 @@
+{
+  "name": "stroyles-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "СтройЛес — B2B lumber wholesale site",
+  "scripts": {
+    "serve": "node serve.mjs",
+    "screenshot": "node screenshot.mjs"
+  },
+  "devDependencies": {
+    "puppeteer": "^23.0.0",
+    "sharp": "^0.33.0"
+  }
+}
