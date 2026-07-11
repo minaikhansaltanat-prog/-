@@ -296,7 +296,10 @@
           <span class="text-sm font-bold text-pine" data-i18n="index.calc_result_label">Объём партии</span>
           <span data-calc="result" class="font-display text-2xl text-pine">0.000 м³</span>
         </div>
-        <button data-calc="price-btn" class="btn btn-primary w-full" data-i18n="index.calc_price_btn">Узнать стоимость за этот объём</button>
+        <button data-calc="price-btn" class="btn btn-primary w-full !whitespace-normal text-center leading-tight">
+          <span class="lg:hidden" data-i18n="index.calc_price_btn_short">Расчёт</span>
+          <span class="hidden lg:inline" data-i18n="index.calc_price_btn">Узнать стоимость за этот объём</span>
+        </button>
       </div>
     </div>
   </div>
