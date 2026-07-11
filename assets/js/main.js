@@ -1,7 +1,7 @@
 /* СтройЛес — header, mobile drawer, WhatsApp helpers, scroll reveal */
 (function () {
   const WHATSAPP_NUMBER = '77025029293';
-  const PHONE_NUMBER = '+77751247234';
+  const PHONE_NUMBER = '+77025029293';
 
   function waLink(message) {
     const base = `https://wa.me/${WHATSAPP_NUMBER}`;

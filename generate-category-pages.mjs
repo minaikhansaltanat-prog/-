@@ -36,7 +36,7 @@ function head(cat) {
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/img/${cat.heroImg}-lg.webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231F1811'/%3E%3Cpath d='M20 65 L50 25 L80 65 Z' fill='none' stroke='%23C1602C' stroke-width='7'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/css/styles.css?v=3">
+<link rel="stylesheet" href="assets/css/styles.css?v=4">
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
   tailwind.config = {
@@ -103,9 +103,9 @@ ${catDropdown}
 
     <div class="hidden lg:flex items-center gap-3">
       <div class="lang-switch"><button data-lang="ru">РУС</button><button data-lang="kk">ҚАЗ</button></div>
-      <a data-tel href="tel:+77751247234" class="btn btn-ghost-light !px-4 !py-2.5 text-sm">
+      <a data-tel href="tel:+77025029293" class="btn btn-ghost-light !px-4 !py-2.5 text-sm">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C11 21 3 13 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.2 2.2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-        +7 775 124 72 34
+        +7 702 502 9293
       </a>
       <a data-wa="generic" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp !px-4 !py-2.5 text-sm" data-i18n="common.cta_whatsapp">WhatsApp</a>
     </div>
@@ -142,7 +142,7 @@ ${links}
       <a href="index.html#contacts" class="py-3 text-cream font-display text-xl" data-i18n="common.nav_contacts">Контакты</a>
     </div>
     <div class="px-5 pb-8 pt-2 flex flex-col gap-3 relative z-10">
-      <a data-tel href="tel:+77751247234" class="btn btn-ghost-light w-full">+7 775 124 72 34</a>
+      <a data-tel href="tel:+77025029293" class="btn btn-ghost-light w-full">+7 702 502 9293</a>
       <a data-wa="generic" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp w-full" data-i18n="common.cta_whatsapp">WhatsApp</a>
     </div>
   </div>
@@ -303,7 +303,7 @@ ${NAV_ORDER.map((s) => `          <a href="${s}.html" class="text-cream/70 hover
         <div class="flex flex-col gap-2.5 text-sm">
           <span class="text-cream/70" data-i18n="common.footer_address">трасса Астана – Караганда, 2е</span>
           <span class="text-cream/70" data-i18n="common.footer_hours">Пн–Вс: 09:00–18:00</span>
-          <a data-tel href="tel:+77751247234" class="text-cream/70 hover:text-amber-light transition-colors">+7 775 124 72 34</a>
+          <a data-tel href="tel:+77025029293" class="text-cream/70 hover:text-amber-light transition-colors">+7 702 502 9293</a>
           <a data-wa="generic" href="#" target="_blank" rel="noopener" class="text-cream/70 hover:text-amber-light transition-colors">WhatsApp: +7 702 502 9293</a>
         </div>
       </div>
@@ -318,9 +318,9 @@ ${NAV_ORDER.map((s) => `          <a href="${s}.html" class="text-cream/70 hover
   </span>
 </a>
 
-<script src="assets/js/i18n.js?v=3"></script>
-<script src="assets/js/main.js?v=3"></script>
-<script src="assets/js/carousel.js?v=3"></script>
+<script src="assets/js/i18n.js?v=4"></script>
+<script src="assets/js/main.js?v=4"></script>
+<script src="assets/js/carousel.js?v=4"></script>
 <script>
   document.addEventListener('DOMContentLoaded', function () {
     var ruName = window.StroylesI18n.t('${catLine(cat.slug)}', 'ru');
